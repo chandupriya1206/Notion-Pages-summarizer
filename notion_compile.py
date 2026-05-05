@@ -7,7 +7,8 @@ so you can confirm before compiling, then recursively fetches all
 content and writes a single structured Markdown file.
 
 SETUP (one-time):
-  pip install notion-client
+  pip install notion-client python-dotenv
+  
 
 HOW TO GET YOUR CREDENTIALS:
   1. Go to https://www.notion.so/my-integrations
