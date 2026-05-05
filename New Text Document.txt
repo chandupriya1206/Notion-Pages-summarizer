@@ -1,0 +1,27 @@
+Quick steps:
+
+**1. Go to Notion Integrations**
+→ [https://www.notion.so/my-integrations](https://www.notion.so/my-integrations)
+
+**2. Create a new integration**
+- Click **"New integration"**
+- Give it any name (e.g. "Issues Compiler")
+- Select your workspace
+- Click **"Submit"**
+
+**3. Copy the token**
+- On the next screen you'll see **"Internal Integration Secret"**
+- Click **"Show"** → **"Copy"**
+- It starts with `secret_...`
+- Paste it as `NOTION_TOKEN` in the script
+
+**4. Share your pages with the integration** ← easy to forget this
+- Open any Notion page you want the script to access
+- Click `···` (top right corner)
+- Click **"Connect to"** or **"Add connections"**
+- Select your integration name
+- ⚠️ Do this for each top-level page. Child pages inside it are automatically included.
+
+---
+
+That's it. The token doesn't expire unless you manually rotate it. Keep it private — treat it like a password, don't commit it to GitHub etc.
